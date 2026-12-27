@@ -1,0 +1,21 @@
+[INFO] Tests run: 6186, Failures: 0, Errors: 0, Skipped: 45
+[INFO] Tests run: 356, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] OpenMRS BOM ........................................ SUCCESS [  0.497 s]
+[INFO] OpenMRS ............................................ SUCCESS [ 12.568 s]
+[INFO] openmrs-tools ...................................... SUCCESS [  0.706 s]
+[INFO] openmrs-test ....................................... SUCCESS [  9.733 s]
+[INFO] openmrs-api ........................................ SUCCESS [05:27 min]
+[INFO] openmrs-web ........................................ SUCCESS [01:26 min]
+[INFO] openmrs-webapp ..................................... SUCCESS [ 51.350 s]
+[INFO] openmrs-liquibase .................................. SUCCESS [ 14.061 s]
+[INFO] openmrs-test-suite ................................. SUCCESS [  0.063 s]
+[INFO] openmrs-test-suite-module .......................... SUCCESS [  0.782 s]
+[INFO] openmrs-test-suite-module-api ...................... SUCCESS [ 29.966 s]
+[INFO] openmrs-test-suite-module-omod ..................... SUCCESS [01:37 min]
+[INFO] openmrs-test-suite-performance ..................... SUCCESS [  2.091 s]
+[INFO] BUILD SUCCESS
+[INFO] Total time:  10:38 min
