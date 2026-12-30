@@ -1,0 +1,29 @@
+OpenMRS core TRUNK-6935 • d4f205a645ff6791c01de978ad06ed18aee7f730
+Windows, JDK 21, Maven wrapper offline clean package, Dec 31 2026 IST
+Built from 453e21d with Spotless import ordering applied during the build and committed as shown above.
+6,531 passed, 45 skipped. No failures or test errors. Selected classes shown first are included in the module totals.
+Local Log4j appender and file-lock warnings occurred during the build.
+
+[INFO] Tests run: 189, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 20.85 s -- in org.openmrs.api.PatientServiceTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in org.openmrs.patient.PatientMergeContextTest
+[INFO] Tests run: 6188, Failures: 0, Errors: 0, Skipped: 45
+[INFO] Tests run: 356, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] OpenMRS BOM ........................................ SUCCESS [  1.127 s]
+[INFO] OpenMRS ............................................ SUCCESS [ 15.442 s]
+[INFO] openmrs-tools ...................................... SUCCESS [  4.566 s]
+[INFO] openmrs-test ....................................... SUCCESS [  3.238 s]
+[INFO] openmrs-api ........................................ SUCCESS [11:11 min]
+[INFO] openmrs-web ........................................ SUCCESS [01:56 min]
+[INFO] openmrs-webapp ..................................... SUCCESS [01:24 min]
+[INFO] openmrs-liquibase .................................. SUCCESS [ 22.892 s]
+[INFO] openmrs-test-suite ................................. SUCCESS [  0.207 s]
+[INFO] openmrs-test-suite-module .......................... SUCCESS [  2.325 s]
+[INFO] openmrs-test-suite-module-api ...................... SUCCESS [01:11 min]
+[INFO] openmrs-test-suite-module-omod ..................... SUCCESS [01:26 min]
+[INFO] openmrs-test-suite-performance ..................... SUCCESS [  5.183 s]
+[INFO] BUILD SUCCESS
+
